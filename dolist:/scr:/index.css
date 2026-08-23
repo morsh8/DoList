@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.rdp {
+    --rdp-cell-size: 38px;
+    --rdp-accent-color: #06b6d4;
+    --rdp-backround-color: #18181b;
+    margin:0;
+}
+
+.rdp-day_selected:not(.rdp-day_outside) {
+    background-color: var(--rdp-accent-color);
+    color: white;
+    font-weight: bold;
+}
+
+.rdp-button:hover:not(.rdp-day_outside9) {
+    color: white;
+    font-weight: bold;
+}
